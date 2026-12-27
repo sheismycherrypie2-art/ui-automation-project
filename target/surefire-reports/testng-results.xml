@@ -1,0 +1,332 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="14" passed="14" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-12-27T16:58:58 MSK" name="UI Automation (all)" finished-at="2026-12-27T17:00:34 MSK" duration-ms="96602">
+    <groups>
+    </groups>
+    <test started-at="2026-12-27T16:58:58 MSK" name="Web UI" finished-at="2026-12-27T16:59:24 MSK" duration-ms="25973">
+      <class name="portfolio.tests.web.InternetTests">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:portfolio.tests.web.InternetTests@57c758ac]" started-at="2026-12-27T16:58:58 MSK" name="setUp" finished-at="2026-12-27T16:59:01 MSK" duration-ms="3205" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="addAndDeleteElement()[pri:0, instance:portfolio.tests.web.InternetTests@57c758ac]" started-at="2026-12-27T16:59:01 MSK" name="addAndDeleteElement" description="WEB-05: add and delete elements" finished-at="2026-12-27T16:59:02 MSK" duration-ms="602" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addAndDeleteElement -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:portfolio.tests.web.InternetTests@57c758ac]" started-at="2026-12-27T16:59:02 MSK" name="tearDown" finished-at="2026-12-27T16:59:02 MSK" duration-ms="76" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=addAndDeleteElement status=SUCCESS method=InternetTests.addAndDeleteElement()[pri:0, instance:portfolio.tests.web.InternetTests@57c758ac] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:portfolio.tests.web.InternetTests@57c758ac]" started-at="2026-12-27T16:59:02 MSK" name="setUp" finished-at="2026-12-27T16:59:03 MSK" duration-ms="1817" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="changeCheckboxes()[pri:0, instance:portfolio.tests.web.InternetTests@57c758ac]" started-at="2026-12-27T16:59:03 MSK" name="changeCheckboxes" description="WEB-02: check and uncheck checkboxes" finished-at="2026-12-27T16:59:04 MSK" duration-ms="475" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- changeCheckboxes -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:portfolio.tests.web.InternetTests@57c758ac]" started-at="2026-12-27T16:59:04 MSK" name="tearDown" finished-at="2026-12-27T16:59:04 MSK" duration-ms="69" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=changeCheckboxes status=SUCCESS method=InternetTests.changeCheckboxes()[pri:0, instance:portfolio.tests.web.InternetTests@57c758ac] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:portfolio.tests.web.InternetTests@57c758ac]" started-at="2026-12-27T16:59:04 MSK" name="setUp" finished-at="2026-12-27T16:59:06 MSK" duration-ms="1629" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="homeAndNavigation()[pri:0, instance:portfolio.tests.web.InternetTests@57c758ac]" started-at="2026-12-27T16:59:06 MSK" name="homeAndNavigation" description="WEB-01: home page and navigation" finished-at="2026-12-27T16:59:06 MSK" duration-ms="301" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- homeAndNavigation -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:portfolio.tests.web.InternetTests@57c758ac]" started-at="2026-12-27T16:59:06 MSK" name="tearDown" finished-at="2026-12-27T16:59:06 MSK" duration-ms="70" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=homeAndNavigation status=SUCCESS method=InternetTests.homeAndNavigation()[pri:0, instance:portfolio.tests.web.InternetTests@57c758ac] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:portfolio.tests.web.InternetTests@57c758ac]" started-at="2026-12-27T16:59:06 MSK" name="setUp" finished-at="2026-12-27T16:59:08 MSK" duration-ms="1746" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="inputNumber(java.lang.String)[pri:0, instance:portfolio.tests.web.InternetTests@57c758ac]" started-at="2026-12-27T16:59:08 MSK" name="inputNumber" description="WEB-04: input valid number" data-provider="numbers" finished-at="2026-12-27T16:59:08 MSK" duration-ms="358" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[42]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- inputNumber -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:portfolio.tests.web.InternetTests@57c758ac]" started-at="2026-12-27T16:59:08 MSK" name="tearDown" finished-at="2026-12-27T16:59:08 MSK" duration-ms="70" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=inputNumber status=SUCCESS method=InternetTests.inputNumber(java.lang.String)[pri:0, instance:portfolio.tests.web.InternetTests@57c758ac] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:portfolio.tests.web.InternetTests@57c758ac]" started-at="2026-12-27T16:59:08 MSK" name="setUp" finished-at="2026-12-27T16:59:10 MSK" duration-ms="1690" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="inputNumber(java.lang.String)[pri:0, instance:portfolio.tests.web.InternetTests@57c758ac]" started-at="2026-12-27T16:59:10 MSK" name="inputNumber" description="WEB-04: input valid number" data-provider="numbers" finished-at="2026-12-27T16:59:10 MSK" duration-ms="344" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[-17]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- inputNumber -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:portfolio.tests.web.InternetTests@57c758ac]" started-at="2026-12-27T16:59:10 MSK" name="tearDown" finished-at="2026-12-27T16:59:10 MSK" duration-ms="70" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=inputNumber status=SUCCESS method=InternetTests.inputNumber(java.lang.String)[pri:0, instance:portfolio.tests.web.InternetTests@57c758ac] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:portfolio.tests.web.InternetTests@57c758ac]" started-at="2026-12-27T16:59:10 MSK" name="setUp" finished-at="2026-12-27T16:59:12 MSK" duration-ms="1648" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="inputNumber(java.lang.String)[pri:0, instance:portfolio.tests.web.InternetTests@57c758ac]" started-at="2026-12-27T16:59:12 MSK" name="inputNumber" description="WEB-04: input valid number" data-provider="numbers" finished-at="2026-12-27T16:59:12 MSK" duration-ms="349" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[0]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- inputNumber -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:portfolio.tests.web.InternetTests@57c758ac]" started-at="2026-12-27T16:59:12 MSK" name="tearDown" finished-at="2026-12-27T16:59:12 MSK" duration-ms="70" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=inputNumber status=SUCCESS method=InternetTests.inputNumber(java.lang.String)[pri:0, instance:portfolio.tests.web.InternetTests@57c758ac] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:portfolio.tests.web.InternetTests@57c758ac]" started-at="2026-12-27T16:59:12 MSK" name="setUp" finished-at="2026-12-27T16:59:14 MSK" duration-ms="1764" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="selectDropdownOption(java.lang.String)[pri:0, instance:portfolio.tests.web.InternetTests@57c758ac]" started-at="2026-12-27T16:59:14 MSK" name="selectDropdownOption" description="WEB-03: choose dropdown option" data-provider="dropdownOptions" finished-at="2026-12-27T16:59:15 MSK" duration-ms="480" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Option 1]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- selectDropdownOption -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:portfolio.tests.web.InternetTests@57c758ac]" started-at="2026-12-27T16:59:15 MSK" name="tearDown" finished-at="2026-12-27T16:59:15 MSK" duration-ms="68" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=selectDropdownOption status=SUCCESS method=InternetTests.selectDropdownOption(java.lang.String)[pri:0, instance:portfolio.tests.web.InternetTests@57c758ac] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:portfolio.tests.web.InternetTests@57c758ac]" started-at="2026-12-27T16:59:15 MSK" name="setUp" finished-at="2026-12-27T16:59:16 MSK" duration-ms="1673" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="selectDropdownOption(java.lang.String)[pri:0, instance:portfolio.tests.web.InternetTests@57c758ac]" started-at="2026-12-27T16:59:16 MSK" name="selectDropdownOption" description="WEB-03: choose dropdown option" data-provider="dropdownOptions" finished-at="2026-12-27T16:59:17 MSK" duration-ms="481" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Option 2]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- selectDropdownOption -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:portfolio.tests.web.InternetTests@57c758ac]" started-at="2026-12-27T16:59:17 MSK" name="tearDown" finished-at="2026-12-27T16:59:17 MSK" duration-ms="69" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=selectDropdownOption status=SUCCESS method=InternetTests.selectDropdownOption(java.lang.String)[pri:0, instance:portfolio.tests.web.InternetTests@57c758ac] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:portfolio.tests.web.InternetTests@57c758ac]" started-at="2026-12-27T16:59:17 MSK" name="setUp" finished-at="2026-12-27T16:59:19 MSK" duration-ms="1637" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="waitForDynamicContent()[pri:0, instance:portfolio.tests.web.InternetTests@57c758ac]" started-at="2026-12-27T16:59:19 MSK" name="waitForDynamicContent" description="WEB-06: explicit wait for asynchronous content" finished-at="2026-12-27T16:59:24 MSK" duration-ms="5107" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- waitForDynamicContent -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:portfolio.tests.web.InternetTests@57c758ac]" started-at="2026-12-27T16:59:24 MSK" name="tearDown" finished-at="2026-12-27T16:59:24 MSK" duration-ms="71" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=waitForDynamicContent status=SUCCESS method=InternetTests.waitForDynamicContent()[pri:0, instance:portfolio.tests.web.InternetTests@57c758ac] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- portfolio.tests.web.InternetTests -->
+    </test> <!-- Web UI -->
+    <test started-at="2026-12-27T16:59:24 MSK" name="Android Wikipedia" finished-at="2026-12-27T17:00:34 MSK" duration-ms="70603">
+      <class name="portfolio.tests.mobile.WikipediaTests">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:portfolio.tests.mobile.WikipediaTests@59309333]" started-at="2026-12-27T16:59:24 MSK" name="setUp" finished-at="2026-12-27T16:59:30 MSK" duration-ms="5877" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="findMatchingArticle(java.lang.String)[pri:0, instance:portfolio.tests.mobile.WikipediaTests@59309333]" started-at="2026-12-27T16:59:30 MSK" name="findMatchingArticle" description="MOB-02: search returns matching article" data-provider="articleTitles" finished-at="2026-12-27T16:59:37 MSK" duration-ms="7398" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Berlin]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- findMatchingArticle -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:portfolio.tests.mobile.WikipediaTests@59309333]" started-at="2026-12-27T16:59:37 MSK" name="tearDown" finished-at="2026-12-27T16:59:37 MSK" duration-ms="394" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=findMatchingArticle status=SUCCESS method=WikipediaTests.findMatchingArticle(java.lang.String)[pri:0, instance:portfolio.tests.mobile.WikipediaTests@59309333] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:portfolio.tests.mobile.WikipediaTests@59309333]" started-at="2026-12-27T16:59:37 MSK" name="setUp" finished-at="2026-12-27T16:59:44 MSK" duration-ms="6392" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="findMatchingArticle(java.lang.String)[pri:0, instance:portfolio.tests.mobile.WikipediaTests@59309333]" started-at="2026-12-27T16:59:44 MSK" name="findMatchingArticle" description="MOB-02: search returns matching article" data-provider="articleTitles" finished-at="2026-12-27T16:59:51 MSK" duration-ms="6872" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Linux]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- findMatchingArticle -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:portfolio.tests.mobile.WikipediaTests@59309333]" started-at="2026-12-27T16:59:51 MSK" name="tearDown" finished-at="2026-12-27T16:59:51 MSK" duration-ms="467" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=findMatchingArticle status=SUCCESS method=WikipediaTests.findMatchingArticle(java.lang.String)[pri:0, instance:portfolio.tests.mobile.WikipediaTests@59309333] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:portfolio.tests.mobile.WikipediaTests@59309333]" started-at="2026-12-27T16:59:51 MSK" name="setUp" finished-at="2026-12-27T16:59:57 MSK" duration-ms="5742" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="openArticleAndCheckTitle()[pri:0, instance:portfolio.tests.mobile.WikipediaTests@59309333]" started-at="2026-12-27T16:59:57 MSK" name="openArticleAndCheckTitle" description="MOB-04: open article and verify its title" finished-at="2026-12-27T17:00:06 MSK" duration-ms="9305" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openArticleAndCheckTitle -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:portfolio.tests.mobile.WikipediaTests@59309333]" started-at="2026-12-27T17:00:06 MSK" name="tearDown" finished-at="2026-12-27T17:00:07 MSK" duration-ms="367" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=openArticleAndCheckTitle status=SUCCESS method=WikipediaTests.openArticleAndCheckTitle()[pri:0, instance:portfolio.tests.mobile.WikipediaTests@59309333] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:portfolio.tests.mobile.WikipediaTests@59309333]" started-at="2026-12-27T17:00:07 MSK" name="setUp" finished-at="2026-12-27T17:00:13 MSK" duration-ms="6107" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="openSearchFromHome()[pri:0, instance:portfolio.tests.mobile.WikipediaTests@59309333]" started-at="2026-12-27T17:00:13 MSK" name="openSearchFromHome" description="MOB-01: home screen and search editor" finished-at="2026-12-27T17:00:16 MSK" duration-ms="3388" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openSearchFromHome -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:portfolio.tests.mobile.WikipediaTests@59309333]" started-at="2026-12-27T17:00:16 MSK" name="tearDown" finished-at="2026-12-27T17:00:16 MSK" duration-ms="365" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=openSearchFromHome status=SUCCESS method=WikipediaTests.openSearchFromHome()[pri:0, instance:portfolio.tests.mobile.WikipediaTests@59309333] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:portfolio.tests.mobile.WikipediaTests@59309333]" started-at="2026-12-27T17:00:16 MSK" name="setUp" finished-at="2026-12-27T17:00:23 MSK" duration-ms="6699" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="replaceSearchQuery()[pri:0, instance:portfolio.tests.mobile.WikipediaTests@59309333]" started-at="2026-12-27T17:00:23 MSK" name="replaceSearchQuery" description="MOB-03: replace query and verify new matching result" finished-at="2026-12-27T17:00:34 MSK" duration-ms="10872" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- replaceSearchQuery -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:portfolio.tests.mobile.WikipediaTests@59309333]" started-at="2026-12-27T17:00:34 MSK" name="tearDown" finished-at="2026-12-27T17:00:34 MSK" duration-ms="351" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=replaceSearchQuery status=SUCCESS method=WikipediaTests.replaceSearchQuery()[pri:0, instance:portfolio.tests.mobile.WikipediaTests@59309333] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- portfolio.tests.mobile.WikipediaTests -->
+    </test> <!-- Android Wikipedia -->
+  </suite> <!-- UI Automation (all) -->
+</testng-results>

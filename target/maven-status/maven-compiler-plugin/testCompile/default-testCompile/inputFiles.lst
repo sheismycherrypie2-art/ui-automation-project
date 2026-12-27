@@ -1,0 +1,17 @@
+/home/fredd/ui/ui-automation-project/src/test/java/portfolio/config/TestConfig.java
+/home/fredd/ui/ui-automation-project/src/test/java/portfolio/drivers/AndroidDriverFactory.java
+/home/fredd/ui/ui-automation-project/src/test/java/portfolio/drivers/WebDriverFactory.java
+/home/fredd/ui/ui-automation-project/src/test/java/portfolio/pages/mobile/ArticleScreen.java
+/home/fredd/ui/ui-automation-project/src/test/java/portfolio/pages/mobile/BaseMobileScreen.java
+/home/fredd/ui/ui-automation-project/src/test/java/portfolio/pages/mobile/HomeScreen.java
+/home/fredd/ui/ui-automation-project/src/test/java/portfolio/pages/mobile/SearchScreen.java
+/home/fredd/ui/ui-automation-project/src/test/java/portfolio/pages/web/AddRemovePage.java
+/home/fredd/ui/ui-automation-project/src/test/java/portfolio/pages/web/BaseWebPage.java
+/home/fredd/ui/ui-automation-project/src/test/java/portfolio/pages/web/CheckboxesPage.java
+/home/fredd/ui/ui-automation-project/src/test/java/portfolio/pages/web/DropdownPage.java
+/home/fredd/ui/ui-automation-project/src/test/java/portfolio/pages/web/DynamicLoadingPage.java
+/home/fredd/ui/ui-automation-project/src/test/java/portfolio/pages/web/HomePage.java
+/home/fredd/ui/ui-automation-project/src/test/java/portfolio/pages/web/InputsPage.java
+/home/fredd/ui/ui-automation-project/src/test/java/portfolio/tests/mobile/WikipediaTests.java
+/home/fredd/ui/ui-automation-project/src/test/java/portfolio/tests/web/InternetTests.java
+/home/fredd/ui/ui-automation-project/src/test/java/portfolio/utils/FailureArtifacts.java

@@ -1,0 +1,660 @@
+<!DOCTYPE html>
+
+<html>
+  <head>
+  <meta charset='utf-8'>
+  <title>TestNG reports</title>
+
+    <link type="text/css" href="testng-reports1.css" rel="stylesheet" id="ultra" />
+    <link type="text/css" href="testng-reports.css" rel="stylesheet" id="retro" disabled="false"/>
+    <script type="text/javascript" src="jquery-3.6.0.min.js"></script>
+    <script type="text/javascript" src="testng-reports.js"></script>
+    <script type="text/javascript" src="https://www.google.com/jsapi"></script>
+    <script type='text/javascript'>
+      google.load('visualization', '1', {packages:['table']});
+      google.setOnLoadCallback(drawTable);
+      var suiteTableInitFunctions = new Array();
+      var suiteTableData = new Array();
+    </script>
+    <!--
+      <script type="text/javascript" src="jquery-ui/js/jquery-ui-1.8.16.custom.min.js"></script>
+     -->
+  </head>
+
+  <body>    <div class="top-banner-root">
+      <span class="top-banner-title-font">Test results</span>
+      <button id="button" class="button">Switch Retro Theme</button> <!-- button -->
+      <br/>
+      <span class="top-banner-font-1">1 suite</span>
+    </div> <!-- top-banner-root -->
+    <div class="navigator-root">
+      <div class="navigator-suite-header">
+        <span>All suites</span>
+        <a href="#" title="Collapse/expand all the suites" class="collapse-all-link">
+          <img src="collapseall.gif" class="collapse-all-icon">
+          </img> <!-- collapse-all-icon -->
+        </a> <!-- collapse-all-link -->
+      </div> <!-- navigator-suite-header -->
+      <div class="suite">
+        <div class="rounded-window">
+          <div class="suite-header light-rounded-window-top">
+            <a href="#" panel-name="suite-UI_Automation__all_" class="navigator-link">
+              <span class="suite-name border-passed">UI Automation (all)</span>
+            </a> <!-- navigator-link -->
+          </div> <!-- suite-header light-rounded-window-top -->
+          <div class="navigator-suite-content">
+            <div class="suite-section-title">
+              <span>Info</span>
+            </div> <!-- suite-section-title -->
+            <div class="suite-section-content">
+              <ul>
+                <li>
+                  <a href="#" panel-name="test-xml-UI_Automation__all_" class="navigator-link ">
+                    <span>testng-all.xml</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="testlist-UI_Automation__all_" class="navigator-link ">
+                    <span class="test-stats">2 tests</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="group-UI_Automation__all_" class="navigator-link ">
+                    <span>0 groups</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="times-UI_Automation__all_" class="navigator-link ">
+                    <span>Times</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="reporter-UI_Automation__all_" class="navigator-link ">
+                    <span>Reporter output</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="ignored-methods-UI_Automation__all_" class="navigator-link ">
+                    <span>Ignored methods</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="chronological-UI_Automation__all_" class="navigator-link ">
+                    <span>Chronological view</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+              </ul>
+            </div> <!-- suite-section-content -->
+            <div class="result-section">
+              <div class="suite-section-title">
+                <span>Results</span>
+              </div> <!-- suite-section-title -->
+              <div class="suite-section-content">
+                <ul>
+                  <li>
+                    <span class="method-stats">14 methods,   14 passed</span>
+                  </li>
+                  <li>
+                    <span class="method-list-title passed">Passed methods</span>
+                    <span class="show-or-hide-methods passed">
+                      <a href="#" panel-name="suite-UI_Automation__all_" class="hide-methods passed suite-UI_Automation__all_"> (hide)</a> <!-- hide-methods passed suite-UI_Automation__all_ -->
+                      <a href="#" panel-name="suite-UI_Automation__all_" class="show-methods passed suite-UI_Automation__all_"> (show)</a> <!-- show-methods passed suite-UI_Automation__all_ -->
+                    </span>
+                    <div class="method-list-content passed suite-UI_Automation__all_">
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-UI_Automation__all_" title="portfolio.tests.web.InternetTests" class="method navigator-link" hash-for-method="addAndDeleteElement">addAndDeleteElement</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-UI_Automation__all_" title="portfolio.tests.web.InternetTests" class="method navigator-link" hash-for-method="changeCheckboxes">changeCheckboxes</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-UI_Automation__all_" title="portfolio.tests.mobile.WikipediaTests" class="method navigator-link" hash-for-method="findMatchingArticle(Berlin)">findMatchingArticle(Berlin)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-UI_Automation__all_" title="portfolio.tests.mobile.WikipediaTests" class="method navigator-link" hash-for-method="findMatchingArticle(Linux)">findMatchingArticle(Linux)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-UI_Automation__all_" title="portfolio.tests.web.InternetTests" class="method navigator-link" hash-for-method="homeAndNavigation">homeAndNavigation</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-UI_Automation__all_" title="portfolio.tests.web.InternetTests" class="method navigator-link" hash-for-method="inputNumber(-17)">inputNumber(-17)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-UI_Automation__all_" title="portfolio.tests.web.InternetTests" class="method navigator-link" hash-for-method="inputNumber(42)">inputNumber(42)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-UI_Automation__all_" title="portfolio.tests.web.InternetTests" class="method navigator-link" hash-for-method="inputNumber(0)">inputNumber(0)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-UI_Automation__all_" title="portfolio.tests.mobile.WikipediaTests" class="method navigator-link" hash-for-method="openArticleAndCheckTitle">openArticleAndCheckTitle</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-UI_Automation__all_" title="portfolio.tests.mobile.WikipediaTests" class="method navigator-link" hash-for-method="openSearchFromHome">openSearchFromHome</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-UI_Automation__all_" title="portfolio.tests.mobile.WikipediaTests" class="method navigator-link" hash-for-method="replaceSearchQuery">replaceSearchQuery</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-UI_Automation__all_" title="portfolio.tests.web.InternetTests" class="method navigator-link" hash-for-method="selectDropdownOption(Option 1)">selectDropdownOption(Option 1)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-UI_Automation__all_" title="portfolio.tests.web.InternetTests" class="method navigator-link" hash-for-method="selectDropdownOption(Option 2)">selectDropdownOption(Option 2)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-UI_Automation__all_" title="portfolio.tests.web.InternetTests" class="method navigator-link" hash-for-method="waitForDynamicContent">waitForDynamicContent</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content passed suite-UI_Automation__all_ -->
+                  </li>
+                </ul>
+              </div> <!-- suite-section-content -->
+            </div> <!-- result-section -->
+          </div> <!-- navigator-suite-content -->
+        </div> <!-- rounded-window -->
+      </div> <!-- suite -->
+    </div> <!-- navigator-root -->
+    <div class="wrapper">
+      <div class="main-panel-root">
+        <div panel-name="suite-UI_Automation__all_" class="panel UI_Automation__all_">
+          <div class="suite-UI_Automation__all_-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">portfolio.tests.mobile.WikipediaTests</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="findMatchingArticle(Berlin)">
+                  </a> <!-- findMatchingArticle(Berlin) -->
+                  <span class="method-name">findMatchingArticle</span>
+                  <span class="parameters">(Berlin)</span>
+                  <em>
+(MOB-02: search returns matching article)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="findMatchingArticle(Linux)">
+                  </a> <!-- findMatchingArticle(Linux) -->
+                  <span class="method-name">findMatchingArticle</span>
+                  <span class="parameters">(Linux)</span>
+                  <em>
+(MOB-02: search returns matching article)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="openArticleAndCheckTitle">
+                  </a> <!-- openArticleAndCheckTitle -->
+                  <span class="method-name">openArticleAndCheckTitle</span>
+                  <em>
+(MOB-04: open article and verify its title)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="openSearchFromHome">
+                  </a> <!-- openSearchFromHome -->
+                  <span class="method-name">openSearchFromHome</span>
+                  <em>
+(MOB-01: home screen and search editor)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="replaceSearchQuery">
+                  </a> <!-- replaceSearchQuery -->
+                  <span class="method-name">replaceSearchQuery</span>
+                  <em>
+(MOB-03: replace query and verify new matching result)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-UI_Automation__all_-class-passed -->
+          <div class="suite-UI_Automation__all_-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">portfolio.tests.web.InternetTests</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="addAndDeleteElement">
+                  </a> <!-- addAndDeleteElement -->
+                  <span class="method-name">addAndDeleteElement</span>
+                  <em>
+(WEB-05: add and delete elements)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="changeCheckboxes">
+                  </a> <!-- changeCheckboxes -->
+                  <span class="method-name">changeCheckboxes</span>
+                  <em>
+(WEB-02: check and uncheck checkboxes)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="homeAndNavigation">
+                  </a> <!-- homeAndNavigation -->
+                  <span class="method-name">homeAndNavigation</span>
+                  <em>
+(WEB-01: home page and navigation)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="inputNumber(-17)">
+                  </a> <!-- inputNumber(-17) -->
+                  <span class="method-name">inputNumber</span>
+                  <span class="parameters">(-17)</span>
+                  <em>
+(WEB-04: input valid number)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="inputNumber(42)">
+                  </a> <!-- inputNumber(42) -->
+                  <span class="method-name">inputNumber</span>
+                  <span class="parameters">(42)</span>
+                  <em>
+(WEB-04: input valid number)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="inputNumber(0)">
+                  </a> <!-- inputNumber(0) -->
+                  <span class="method-name">inputNumber</span>
+                  <span class="parameters">(0)</span>
+                  <em>
+(WEB-04: input valid number)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="selectDropdownOption(Option 1)">
+                  </a> <!-- selectDropdownOption(Option 1) -->
+                  <span class="method-name">selectDropdownOption</span>
+                  <span class="parameters">(Option 1)</span>
+                  <em>
+(WEB-03: choose dropdown option)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="selectDropdownOption(Option 2)">
+                  </a> <!-- selectDropdownOption(Option 2) -->
+                  <span class="method-name">selectDropdownOption</span>
+                  <span class="parameters">(Option 2)</span>
+                  <em>
+(WEB-03: choose dropdown option)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="waitForDynamicContent">
+                  </a> <!-- waitForDynamicContent -->
+                  <span class="method-name">waitForDynamicContent</span>
+                  <em>
+(WEB-06: explicit wait for asynchronous content)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-UI_Automation__all_-class-passed -->
+        </div> <!-- panel UI_Automation__all_ -->
+        <div panel-name="test-xml-UI_Automation__all_" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">/home/fredd/ui/ui-automation-project/src/test/resources/testng-all.xml</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <pre>
+&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?&gt;
+&lt;!DOCTYPE suite SYSTEM &quot;https://testng.org/testng-1.0.dtd&quot;&gt;
+&lt;suite name=&quot;UI Automation (all)&quot; guice-stage=&quot;DEVELOPMENT&quot; verbose=&quot;0&quot;&gt;
+  &lt;test thread-count=&quot;5&quot; name=&quot;Web UI&quot; verbose=&quot;0&quot;&gt;
+    &lt;classes&gt;
+      &lt;class name=&quot;portfolio.tests.web.InternetTests&quot;/&gt;
+    &lt;/classes&gt;
+  &lt;/test&gt; &lt;!-- Web UI --&gt;
+  &lt;test thread-count=&quot;5&quot; name=&quot;Android Wikipedia&quot; verbose=&quot;0&quot;&gt;
+    &lt;classes&gt;
+      &lt;class name=&quot;portfolio.tests.mobile.WikipediaTests&quot;/&gt;
+    &lt;/classes&gt;
+  &lt;/test&gt; &lt;!-- Android Wikipedia --&gt;
+&lt;/suite&gt; &lt;!-- UI Automation (all) --&gt;
+            </pre>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="testlist-UI_Automation__all_" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Tests for UI Automation (all)</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <ul>
+              <li>
+                <span class="test-name">Web UI (1 class)</span>
+              </li>
+              <li>
+                <span class="test-name">Android Wikipedia (1 class)</span>
+              </li>
+            </ul>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="group-UI_Automation__all_" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Groups for UI Automation (all)</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="times-UI_Automation__all_" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Times for UI Automation (all)</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="times-div">
+              <script type="text/javascript">
+suiteTableInitFunctions.push('tableData_UI_Automation__all_');
+function tableData_UI_Automation__all_() {
+var data = new google.visualization.DataTable();
+data.addColumn('number', 'Number');
+data.addColumn('string', 'Method');
+data.addColumn('string', 'Class');
+data.addColumn('number', 'Time (ms)');
+data.addRows(14);
+data.setCell(0, 0, 0)
+data.setCell(0, 1, 'replaceSearchQuery')
+data.setCell(0, 2, 'portfolio.tests.mobile.WikipediaTests')
+data.setCell(0, 3, 10872);
+data.setCell(1, 0, 1)
+data.setCell(1, 1, 'openArticleAndCheckTitle')
+data.setCell(1, 2, 'portfolio.tests.mobile.WikipediaTests')
+data.setCell(1, 3, 9305);
+data.setCell(2, 0, 2)
+data.setCell(2, 1, 'findMatchingArticle')
+data.setCell(2, 2, 'portfolio.tests.mobile.WikipediaTests')
+data.setCell(2, 3, 7398);
+data.setCell(3, 0, 3)
+data.setCell(3, 1, 'findMatchingArticle')
+data.setCell(3, 2, 'portfolio.tests.mobile.WikipediaTests')
+data.setCell(3, 3, 6872);
+data.setCell(4, 0, 4)
+data.setCell(4, 1, 'waitForDynamicContent')
+data.setCell(4, 2, 'portfolio.tests.web.InternetTests')
+data.setCell(4, 3, 5107);
+data.setCell(5, 0, 5)
+data.setCell(5, 1, 'openSearchFromHome')
+data.setCell(5, 2, 'portfolio.tests.mobile.WikipediaTests')
+data.setCell(5, 3, 3388);
+data.setCell(6, 0, 6)
+data.setCell(6, 1, 'addAndDeleteElement')
+data.setCell(6, 2, 'portfolio.tests.web.InternetTests')
+data.setCell(6, 3, 602);
+data.setCell(7, 0, 7)
+data.setCell(7, 1, 'selectDropdownOption')
+data.setCell(7, 2, 'portfolio.tests.web.InternetTests')
+data.setCell(7, 3, 481);
+data.setCell(8, 0, 8)
+data.setCell(8, 1, 'selectDropdownOption')
+data.setCell(8, 2, 'portfolio.tests.web.InternetTests')
+data.setCell(8, 3, 480);
+data.setCell(9, 0, 9)
+data.setCell(9, 1, 'changeCheckboxes')
+data.setCell(9, 2, 'portfolio.tests.web.InternetTests')
+data.setCell(9, 3, 475);
+data.setCell(10, 0, 10)
+data.setCell(10, 1, 'inputNumber')
+data.setCell(10, 2, 'portfolio.tests.web.InternetTests')
+data.setCell(10, 3, 358);
+data.setCell(11, 0, 11)
+data.setCell(11, 1, 'inputNumber')
+data.setCell(11, 2, 'portfolio.tests.web.InternetTests')
+data.setCell(11, 3, 349);
+data.setCell(12, 0, 12)
+data.setCell(12, 1, 'inputNumber')
+data.setCell(12, 2, 'portfolio.tests.web.InternetTests')
+data.setCell(12, 3, 344);
+data.setCell(13, 0, 13)
+data.setCell(13, 1, 'homeAndNavigation')
+data.setCell(13, 2, 'portfolio.tests.web.InternetTests')
+data.setCell(13, 3, 301);
+window.suiteTableData['UI_Automation__all_']= { tableData: data, tableDiv: 'times-div-UI_Automation__all_'}
+return data;
+}
+              </script>
+              <span class="suite-total-time">Total running time: 46 seconds</span>
+              <div id="times-div-UI_Automation__all_">
+              </div> <!-- times-div-UI_Automation__all_ -->
+            </div> <!-- times-div -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="reporter-UI_Automation__all_" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Reporter output for UI Automation (all)</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="ignored-methods-UI_Automation__all_" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">0 ignored methods</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="chronological-UI_Automation__all_" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Methods in chronological order</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="chronological-class">
+              <div class="chronological-class-name">portfolio.tests.web.InternetTests</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">0 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">addAndDeleteElement</span>
+                <span class="method-start">3206 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=addAndDeleteElement status=SUCCESS method=InternetTests.addAndDeleteElement()[pri:0...)</span>
+                <span class="method-start">3810 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">3887 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">changeCheckboxes</span>
+                <span class="method-start">5705 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=changeCheckboxes status=SUCCESS method=InternetTests.changeCheckboxes()[pri:0, inst...)</span>
+                <span class="method-start">6181 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">6251 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">homeAndNavigation</span>
+                <span class="method-start">7880 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=homeAndNavigation status=SUCCESS method=InternetTests.homeAndNavigation()[pri:0, in...)</span>
+                <span class="method-start">8181 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">8252 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">inputNumber(42)</span>
+                <span class="method-start">9998 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=inputNumber status=SUCCESS method=InternetTests.inputNumber(java.lang.String)[pri:0...)</span>
+                <span class="method-start">10357 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">10428 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">inputNumber(-17)</span>
+                <span class="method-start">12118 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=inputNumber status=SUCCESS method=InternetTests.inputNumber(java.lang.String)[pri:0...)</span>
+                <span class="method-start">12462 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">12533 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">inputNumber(0)</span>
+                <span class="method-start">14181 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=inputNumber status=SUCCESS method=InternetTests.inputNumber(java.lang.String)[pri:0...)</span>
+                <span class="method-start">14530 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">14601 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">selectDropdownOption(Option 1)</span>
+                <span class="method-start">16365 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=selectDropdownOption status=SUCCESS method=InternetTests.selectDropdownOption(java....)</span>
+                <span class="method-start">16845 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">16913 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">selectDropdownOption(Option 2)</span>
+                <span class="method-start">18586 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=selectDropdownOption status=SUCCESS method=InternetTests.selectDropdownOption(java....)</span>
+                <span class="method-start">19068 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">19138 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">waitForDynamicContent</span>
+                <span class="method-start">20775 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=waitForDynamicContent status=SUCCESS method=InternetTests.waitForDynamicContent()[p...)</span>
+                <span class="method-start">25882 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">portfolio.tests.mobile.WikipediaTests</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">25981 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">findMatchingArticle(Berlin)</span>
+                <span class="method-start">31858 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=findMatchingArticle status=SUCCESS method=WikipediaTests.findMatchingArticle(java.l...)</span>
+                <span class="method-start">39257 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">39652 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">findMatchingArticle(Linux)</span>
+                <span class="method-start">46044 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=findMatchingArticle status=SUCCESS method=WikipediaTests.findMatchingArticle(java.l...)</span>
+                <span class="method-start">52917 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">53384 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">openArticleAndCheckTitle</span>
+                <span class="method-start">59126 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=openArticleAndCheckTitle status=SUCCESS method=WikipediaTests.openArticleAndCheckTi...)</span>
+                <span class="method-start">68432 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">68799 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">openSearchFromHome</span>
+                <span class="method-start">74906 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=openSearchFromHome status=SUCCESS method=WikipediaTests.openSearchFromHome()[pri:0,...)</span>
+                <span class="method-start">78294 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">78660 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">replaceSearchQuery</span>
+                <span class="method-start">85359 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=replaceSearchQuery status=SUCCESS method=WikipediaTests.replaceSearchQuery()[pri:0,...)</span>
+                <span class="method-start">96232 ms</span>
+              </div> <!-- configuration-method after -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+      </div> <!-- main-panel-root -->
+    </div> <!-- wrapper -->
+  </body>
+<script type="text/javascript" src="testng-reports2.js"></script>
+</html>

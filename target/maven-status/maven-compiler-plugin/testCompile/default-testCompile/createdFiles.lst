@@ -1,0 +1,17 @@
+portfolio/drivers/AndroidDriverFactory.class
+portfolio/pages/web/DynamicLoadingPage.class
+portfolio/pages/web/DropdownPage.class
+portfolio/utils/FailureArtifacts.class
+portfolio/pages/mobile/SearchScreen.class
+portfolio/pages/web/AddRemovePage.class
+portfolio/pages/web/InputsPage.class
+portfolio/config/TestConfig.class
+portfolio/tests/web/InternetTests.class
+portfolio/tests/mobile/WikipediaTests.class
+portfolio/pages/mobile/BaseMobileScreen.class
+portfolio/pages/mobile/ArticleScreen.class
+portfolio/pages/web/HomePage.class
+portfolio/drivers/WebDriverFactory.class
+portfolio/pages/mobile/HomeScreen.class
+portfolio/pages/web/CheckboxesPage.class
+portfolio/pages/web/BaseWebPage.class

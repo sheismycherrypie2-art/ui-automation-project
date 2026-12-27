@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" version="3.0.2" name="TestSuite" time="96.945" tests="14" errors="0" skipped="0" failures="0">
+  <properties>
+    <property name="java.specification.version" value="21"/>
+    <property name="sun.jnu.encoding" value="UTF-8"/>
+    <property name="java.class.path" value="/home/fredd/ui/ui-automation-project/target/test-classes:/home/fredd/ui/ui-automation-project/target/classes:/home/fredd/.m2/repository/org/seleniumhq/selenium/selenium-java/4.50.0/selenium-java-4.50.0.jar:/home/fredd/.m2/repository/org/seleniumhq/selenium/selenium-api/4.50.0/selenium-api-4.50.0.jar:/home/fredd/.m2/repository/org/seleniumhq/selenium/selenium-chrome-driver/4.50.0/selenium-chrome-driver-4.50.0.jar:/home/fredd/.m2/repository/com/google/auto/service/auto-service-annotations/1.1.1/auto-service-annotations-1.1.1.jar:/home/fredd/.m2/repository/org/seleniumhq/selenium/selenium-chromium-driver/4.50.0/selenium-chromium-driver-4.50.0.jar:/home/fredd/.m2/repository/org/seleniumhq/selenium/selenium-json/4.50.0/selenium-json-4.50.0.jar:/home/fredd/.m2/repository/org/seleniumhq/selenium/selenium-manager/4.50.0/selenium-manager-4.50.0.jar:/home/fredd/.m2/repository/org/seleniumhq/selenium/selenium-devtools-latest/4.50.0/selenium-devtools-latest-4.50.0.jar:/home/fredd/.m2/repository/org/seleniumhq/selenium/selenium-devtools-v152/4.50.0/selenium-devtools-v152-4.50.0.jar:/home/fredd/.m2/repository/org/seleniumhq/selenium/selenium-devtools-v153/4.50.0/selenium-devtools-v153-4.50.0.jar:/home/fredd/.m2/repository/org/seleniumhq/selenium/selenium-devtools-v154/4.50.0/selenium-devtools-v154-4.50.0.jar:/home/fredd/.m2/repository/org/seleniumhq/selenium/selenium-edge-driver/4.50.0/selenium-edge-driver-4.50.0.jar:/home/fredd/.m2/repository/org/seleniumhq/selenium/selenium-firefox-driver/4.50.0/selenium-firefox-driver-4.50.0.jar:/home/fredd/.m2/repository/org/seleniumhq/selenium/selenium-http/4.50.0/selenium-http-4.50.0.jar:/home/fredd/.m2/repository/org/seleniumhq/selenium/selenium-ie-driver/4.50.0/selenium-ie-driver-4.50.0.jar:/home/fredd/.m2/repository/org/seleniumhq/selenium/selenium-remote-driver/4.50.0/selenium-remote-driver-4.50.0.jar:/home/fredd/.m2/repository/com/google/guava/guava/33.7.1-jre/guava-33.7.1-jre.jar:/home/fredd/.m2/repository/com/google/guava/failureaccess/1.0.3/failureaccess-1.0.3.jar:/home/fredd/.m2/repository/com/google/guava/listenablefuture/9999.0-empty-to-avoid-conflict-with-guava/listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar:/home/fredd/.m2/repository/com/google/j2objc/j2objc-annotations/3.1/j2objc-annotations-3.1.jar:/home/fredd/.m2/repository/io/opentelemetry/opentelemetry-api/1.66.0/opentelemetry-api-1.66.0.jar:/home/fredd/.m2/repository/io/opentelemetry/opentelemetry-context/1.66.0/opentelemetry-context-1.66.0.jar:/home/fredd/.m2/repository/io/opentelemetry/opentelemetry-common/1.66.0/opentelemetry-common-1.66.0.jar:/home/fredd/.m2/repository/io/opentelemetry/opentelemetry-exporter-logging/1.66.0/opentelemetry-exporter-logging-1.66.0.jar:/home/fredd/.m2/repository/io/opentelemetry/opentelemetry-sdk-common/1.66.0/opentelemetry-sdk-common-1.66.0.jar:/home/fredd/.m2/repository/io/opentelemetry/opentelemetry-sdk-extension-autoconfigure-spi/1.66.0/opentelemetry-sdk-extension-autoconfigure-spi-1.66.0.jar:/home/fredd/.m2/repository/io/opentelemetry/opentelemetry-sdk-extension-autoconfigure/1.66.0/opentelemetry-sdk-extension-autoconfigure-1.66.0.jar:/home/fredd/.m2/repository/io/opentelemetry/opentelemetry-sdk-trace/1.66.0/opentelemetry-sdk-trace-1.66.0.jar:/home/fredd/.m2/repository/io/opentelemetry/opentelemetry-sdk/1.66.0/opentelemetry-sdk-1.66.0.jar:/home/fredd/.m2/repository/io/opentelemetry/opentelemetry-sdk-metrics/1.66.0/opentelemetry-sdk-metrics-1.66.0.jar:/home/fredd/.m2/repository/io/opentelemetry/opentelemetry-sdk-logs/1.66.0/opentelemetry-sdk-logs-1.66.0.jar:/home/fredd/.m2/repository/org/seleniumhq/selenium/selenium-os/4.50.0/selenium-os-4.50.0.jar:/home/fredd/.m2/repository/org/seleniumhq/selenium/selenium-safari-driver/4.50.0/selenium-safari-driver-4.50.0.jar:/home/fredd/.m2/repository/org/seleniumhq/selenium/selenium-support/4.50.0/selenium-support-4.50.0.jar:/home/fredd/.m2/repository/io/appium/java-client/11.1.0/java-client-11.1.0.jar:/home/fredd/.m2/repository/com/google/code/gson/gson/2.15.0/gson-2.15.0.jar:/home/fredd/.m2/repository/com/google/errorprone/error_prone_annotations/2.50.0/error_prone_annotations-2.50.0.jar:/home/fredd/.m2/repository/net/bytebuddy/byte-buddy/1.18.17/byte-buddy-1.18.17.jar:/home/fredd/.m2/repository/org/slf4j/slf4j-api/2.0.20/slf4j-api-2.0.20.jar:/home/fredd/.m2/repository/org/jspecify/jspecify/1.0.1/jspecify-1.0.1.jar:/home/fredd/.m2/repository/org/testng/testng/7.11.0/testng-7.11.0.jar:/home/fredd/.m2/repository/org/jcommander/jcommander/1.83/jcommander-1.83.jar:/home/fredd/.m2/repository/org/webjars/jquery/3.7.1/jquery-3.7.1.jar:"/>
+    <property name="java.vm.vendor" value="Ubuntu"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="web.headless" value="true"/>
+    <property name="java.vendor.url" value="https://ubuntu.com/"/>
+    <property name="user.timezone" value="Europe/Moscow"/>
+    <property name="os.name" value="Linux"/>
+    <property name="java.vm.specification.version" value="21"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="sun.boot.library.path" value="/usr/lib/jvm/java-21-openjdk-amd64/lib"/>
+    <property name="sun.java.command" value="/home/fredd/ui/ui-automation-project/target/surefire/surefirebooter-20261227165857796_3.jar /home/fredd/ui/ui-automation-project/target/surefire 2026-12-27T16-58-57_739-jvmRun1 surefire-20261227165857796_1tmp surefire_0-20261227165857796_2tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="/home/fredd/ui/ui-automation-project/target/test-classes:/home/fredd/ui/ui-automation-project/target/classes:/home/fredd/.m2/repository/org/seleniumhq/selenium/selenium-java/4.50.0/selenium-java-4.50.0.jar:/home/fredd/.m2/repository/org/seleniumhq/selenium/selenium-api/4.50.0/selenium-api-4.50.0.jar:/home/fredd/.m2/repository/org/seleniumhq/selenium/selenium-chrome-driver/4.50.0/selenium-chrome-driver-4.50.0.jar:/home/fredd/.m2/repository/com/google/auto/service/auto-service-annotations/1.1.1/auto-service-annotations-1.1.1.jar:/home/fredd/.m2/repository/org/seleniumhq/selenium/selenium-chromium-driver/4.50.0/selenium-chromium-driver-4.50.0.jar:/home/fredd/.m2/repository/org/seleniumhq/selenium/selenium-json/4.50.0/selenium-json-4.50.0.jar:/home/fredd/.m2/repository/org/seleniumhq/selenium/selenium-manager/4.50.0/selenium-manager-4.50.0.jar:/home/fredd/.m2/repository/org/seleniumhq/selenium/selenium-devtools-latest/4.50.0/selenium-devtools-latest-4.50.0.jar:/home/fredd/.m2/repository/org/seleniumhq/selenium/selenium-devtools-v152/4.50.0/selenium-devtools-v152-4.50.0.jar:/home/fredd/.m2/repository/org/seleniumhq/selenium/selenium-devtools-v153/4.50.0/selenium-devtools-v153-4.50.0.jar:/home/fredd/.m2/repository/org/seleniumhq/selenium/selenium-devtools-v154/4.50.0/selenium-devtools-v154-4.50.0.jar:/home/fredd/.m2/repository/org/seleniumhq/selenium/selenium-edge-driver/4.50.0/selenium-edge-driver-4.50.0.jar:/home/fredd/.m2/repository/org/seleniumhq/selenium/selenium-firefox-driver/4.50.0/selenium-firefox-driver-4.50.0.jar:/home/fredd/.m2/repository/org/seleniumhq/selenium/selenium-http/4.50.0/selenium-http-4.50.0.jar:/home/fredd/.m2/repository/org/seleniumhq/selenium/selenium-ie-driver/4.50.0/selenium-ie-driver-4.50.0.jar:/home/fredd/.m2/repository/org/seleniumhq/selenium/selenium-remote-driver/4.50.0/selenium-remote-driver-4.50.0.jar:/home/fredd/.m2/repository/com/google/guava/guava/33.7.1-jre/guava-33.7.1-jre.jar:/home/fredd/.m2/repository/com/google/guava/failureaccess/1.0.3/failureaccess-1.0.3.jar:/home/fredd/.m2/repository/com/google/guava/listenablefuture/9999.0-empty-to-avoid-conflict-with-guava/listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar:/home/fredd/.m2/repository/com/google/j2objc/j2objc-annotations/3.1/j2objc-annotations-3.1.jar:/home/fredd/.m2/repository/io/opentelemetry/opentelemetry-api/1.66.0/opentelemetry-api-1.66.0.jar:/home/fredd/.m2/repository/io/opentelemetry/opentelemetry-context/1.66.0/opentelemetry-context-1.66.0.jar:/home/fredd/.m2/repository/io/opentelemetry/opentelemetry-common/1.66.0/opentelemetry-common-1.66.0.jar:/home/fredd/.m2/repository/io/opentelemetry/opentelemetry-exporter-logging/1.66.0/opentelemetry-exporter-logging-1.66.0.jar:/home/fredd/.m2/repository/io/opentelemetry/opentelemetry-sdk-common/1.66.0/opentelemetry-sdk-common-1.66.0.jar:/home/fredd/.m2/repository/io/opentelemetry/opentelemetry-sdk-extension-autoconfigure-spi/1.66.0/opentelemetry-sdk-extension-autoconfigure-spi-1.66.0.jar:/home/fredd/.m2/repository/io/opentelemetry/opentelemetry-sdk-extension-autoconfigure/1.66.0/opentelemetry-sdk-extension-autoconfigure-1.66.0.jar:/home/fredd/.m2/repository/io/opentelemetry/opentelemetry-sdk-trace/1.66.0/opentelemetry-sdk-trace-1.66.0.jar:/home/fredd/.m2/repository/io/opentelemetry/opentelemetry-sdk/1.66.0/opentelemetry-sdk-1.66.0.jar:/home/fredd/.m2/repository/io/opentelemetry/opentelemetry-sdk-metrics/1.66.0/opentelemetry-sdk-metrics-1.66.0.jar:/home/fredd/.m2/repository/io/opentelemetry/opentelemetry-sdk-logs/1.66.0/opentelemetry-sdk-logs-1.66.0.jar:/home/fredd/.m2/repository/org/seleniumhq/selenium/selenium-os/4.50.0/selenium-os-4.50.0.jar:/home/fredd/.m2/repository/org/seleniumhq/selenium/selenium-safari-driver/4.50.0/selenium-safari-driver-4.50.0.jar:/home/fredd/.m2/repository/org/seleniumhq/selenium/selenium-support/4.50.0/selenium-support-4.50.0.jar:/home/fredd/.m2/repository/io/appium/java-client/11.1.0/java-client-11.1.0.jar:/home/fredd/.m2/repository/com/google/code/gson/gson/2.15.0/gson-2.15.0.jar:/home/fredd/.m2/repository/com/google/errorprone/error_prone_annotations/2.50.0/error_prone_annotations-2.50.0.jar:/home/fredd/.m2/repository/net/bytebuddy/byte-buddy/1.18.17/byte-buddy-1.18.17.jar:/home/fredd/.m2/repository/org/slf4j/slf4j-api/2.0.20/slf4j-api-2.0.20.jar:/home/fredd/.m2/repository/org/jspecify/jspecify/1.0.1/jspecify-1.0.1.jar:/home/fredd/.m2/repository/org/testng/testng/7.11.0/testng-7.11.0.jar:/home/fredd/.m2/repository/org/jcommander/jcommander/1.83/jcommander-1.83.jar:/home/fredd/.m2/repository/org/webjars/jquery/3.7.1/jquery-3.7.1.jar:"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="/home/fredd"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2026-11-17"/>
+    <property name="java.home" value="/usr/lib/jvm/java-21-openjdk-amd64"/>
+    <property name="file.separator" value="/"/>
+    <property name="basedir" value="/home/fredd/ui/ui-automation-project"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="surefire.real.class.path" value="/home/fredd/ui/ui-automation-project/target/surefire/surefirebooter-20261227165857796_3.jar"/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="21.0.13.1+2-1-24.04.1-Ubuntu"/>
+    <property name="user.name" value="fredd"/>
+    <property name="mobile.udid" value="emulator-5554"/>
+    <property name="stdout.encoding" value="UTF-8"/>
+    <property name="path.separator" value=":"/>
+    <property name="os.version" value="6.6.87.2-microsoft-standard-WSL2"/>
+    <property name="java.runtime.name" value="OpenJDK Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="OpenJDK 64-Bit Server VM"/>
+    <property name="localRepository" value="/home/fredd/.m2/repository"/>
+    <property name="java.vendor.url.bug" value="https://bugs.launchpad.net/ubuntu/+source/openjdk-21"/>
+    <property name="java.io.tmpdir" value="/tmp"/>
+    <property name="java.version" value="21.0.13.1"/>
+    <property name="user.dir" value="/home/fredd/ui/ui-automation-project"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="native.encoding" value="UTF-8"/>
+    <property name="java.library.path" value="/usr/java/packages/lib:/usr/lib/x86_64-linux-gnu/jni:/lib/x86_64-linux-gnu:/usr/lib/x86_64-linux-gnu:/usr/lib/jni:/lib:/usr/lib"/>
+    <property name="stderr.encoding" value="UTF-8"/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="java.vendor" value="Ubuntu"/>
+    <property name="java.vm.version" value="21.0.13.1+2-1-24.04.1-Ubuntu"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.class.version" value="65.0"/>
+  </properties>
+  <testcase name="addAndDeleteElement" classname="portfolio.tests.web.InternetTests" time="0.603">
+    <system-err><![CDATA[SLF4J(W): No SLF4J providers were found.
+SLF4J(W): Defaulting to no-operation (NOP) logger implementation
+SLF4J(W): See https://www.slf4j.org/codes.html#noProviders for further details.
+Dec 27, 2026 4:58:59 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 159
+]]></system-err>
+  </testcase>
+  <testcase name="changeCheckboxes" classname="portfolio.tests.web.InternetTests" time="0.476">
+    <system-err><![CDATA[Dec 27, 2026 4:59:02 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 159
+]]></system-err>
+  </testcase>
+  <testcase name="homeAndNavigation" classname="portfolio.tests.web.InternetTests" time="0.301">
+    <system-err><![CDATA[Dec 27, 2026 4:59:04 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 159
+]]></system-err>
+  </testcase>
+  <testcase name="inputNumber[42](1)" classname="portfolio.tests.web.InternetTests" time="0.359">
+    <system-err><![CDATA[Dec 27, 2026 4:59:06 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 159
+]]></system-err>
+  </testcase>
+  <testcase name="inputNumber[-17](2)" classname="portfolio.tests.web.InternetTests" time="0.344">
+    <system-err><![CDATA[Dec 27, 2026 4:59:08 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 159
+]]></system-err>
+  </testcase>
+  <testcase name="inputNumber[0](3)" classname="portfolio.tests.web.InternetTests" time="0.35">
+    <system-err><![CDATA[Dec 27, 2026 4:59:11 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 159
+]]></system-err>
+  </testcase>
+  <testcase name="selectDropdownOption[Option 1](1)" classname="portfolio.tests.web.InternetTests" time="0.48">
+    <system-err><![CDATA[Dec 27, 2026 4:59:13 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 159
+]]></system-err>
+  </testcase>
+  <testcase name="selectDropdownOption[Option 2](2)" classname="portfolio.tests.web.InternetTests" time="0.481">
+    <system-err><![CDATA[Dec 27, 2026 4:59:15 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 159
+]]></system-err>
+  </testcase>
+  <testcase name="waitForDynamicContent" classname="portfolio.tests.web.InternetTests" time="5.107">
+    <system-err><![CDATA[Dec 27, 2026 4:59:17 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 159
+]]></system-err>
+  </testcase>
+  <testcase name="findMatchingArticle[Berlin](1)" classname="portfolio.tests.mobile.WikipediaTests" time="7.399"/>
+  <testcase name="findMatchingArticle[Linux](2)" classname="portfolio.tests.mobile.WikipediaTests" time="6.873"/>
+  <testcase name="openArticleAndCheckTitle" classname="portfolio.tests.mobile.WikipediaTests" time="9.306"/>
+  <testcase name="openSearchFromHome" classname="portfolio.tests.mobile.WikipediaTests" time="3.388"/>
+  <testcase name="replaceSearchQuery" classname="portfolio.tests.mobile.WikipediaTests" time="10.872"/>
+</testsuite>
